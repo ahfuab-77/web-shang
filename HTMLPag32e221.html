@@ -1,0 +1,2254 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="شنغهاي للسفريات والسياحة - رحلتك تبدأ معنا. أفضل خدمات السفر والسياحة في صنعاء" />
+  <meta name="keywords" content="شنغهاي سفريات, سياحة يمن, حجز طيران, تأشيرات, عمرة, رحلات سياحية" />
+  <title>شنغهاي للسفريات والسياحة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    :root {
+      --blue-900: #0d1f5c;
+      --blue-800: #1a2e7a;
+      --blue-700: #2040a0;
+      --blue-600: #2b4cb3;
+      --blue-500: #3a5fc4;
+      --blue-400: #5578d4;
+      --blue-300: #7a9be0;
+      --blue-200: #b0c4ef;
+      --blue-100: #dce7f9;
+      --blue-50:  #f0f5ff;
+
+      --gold-700: #a07800;
+      --gold-600: #c49200;
+      --gold-500: #e0a800;
+      --gold-400: #f5bc20;
+      --gold-300: #f9cf5a;
+      --gold-200: #fce49a;
+      --gold-100: #fef5d4;
+
+      --pink: #e91e8c;
+      --pink-light: #f062b0;
+
+      --neutral-900: #111827;
+      --neutral-800: #1f2937;
+      --neutral-700: #374151;
+      --neutral-600: #4b5563;
+      --neutral-500: #6b7280;
+      --neutral-400: #9ca3af;
+      --neutral-300: #d1d5db;
+      --neutral-200: #e5e7eb;
+      --neutral-100: #f3f4f6;
+      --neutral-50:  #f9fafb;
+
+      --success: #10b981;
+      --warning: #f59e0b;
+      --error:   #ef4444;
+      --white:   #ffffff;
+
+      --shadow-sm: 0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.05);
+      --shadow-md: 0 4px 16px rgba(0,0,0,.10), 0 2px 6px rgba(0,0,0,.06);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,.14), 0 4px 12px rgba(0,0,0,.08);
+      --shadow-xl: 0 24px 60px rgba(0,0,0,.18);
+      --shadow-blue: 0 8px 32px rgba(43,76,179,.30);
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+      --radius-full: 9999px;
+
+      --transition: .25s cubic-bezier(.4,0,.2,1);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background: var(--white);
+      color: var(--neutral-800);
+      line-height: 1.6;
+      direction: rtl;
+      overflow-x: hidden;
+    }
+
+    /* ─── SCROLLBAR ─── */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--neutral-100); }
+    ::-webkit-scrollbar-thumb { background: var(--blue-400); border-radius: 4px; }
+
+    /* ─── UTILITY ─── */
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 24px; }
+    .section-pad { padding: 96px 0; }
+    .section-pad-sm { padding: 64px 0; }
+
+    .section-header { text-align: center; margin-bottom: 64px; }
+    .section-label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: .8rem; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--gold-600);
+      background: var(--gold-100); padding: 6px 18px;
+      border-radius: var(--radius-full); margin-bottom: 16px;
+    }
+    .section-title {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 800; color: var(--blue-900); line-height: 1.25;
+      margin-bottom: 16px;
+    }
+    .section-title span { color: var(--blue-600); }
+    .section-desc {
+      font-size: 1.05rem; color: var(--neutral-600);
+      max-width: 560px; margin: 0 auto; line-height: 1.8;
+    }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: inherit; font-weight: 700; font-size: .95rem;
+      padding: 14px 32px; border-radius: var(--radius-full);
+      border: none; cursor: pointer; text-decoration: none;
+      transition: var(--transition); white-space: nowrap;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      color: var(--white);
+      box-shadow: var(--shadow-blue);
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, var(--blue-700), var(--blue-900));
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(43,76,179,.4);
+    }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+      color: var(--blue-900);
+      box-shadow: 0 8px 24px rgba(224,168,0,.35);
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 36px rgba(224,168,0,.45);
+    }
+    .btn-outline {
+      background: transparent;
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,.6);
+      backdrop-filter: blur(6px);
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,.15);
+      border-color: var(--white);
+    }
+    .btn-outline-blue {
+      background: transparent;
+      color: var(--blue-600);
+      border: 2px solid var(--blue-600);
+    }
+    .btn-outline-blue:hover {
+      background: var(--blue-600);
+      color: var(--white);
+    }
+    .btn-sm { padding: 10px 22px; font-size: .85rem; }
+
+    /* ─── NAVBAR ─── */
+    .navbar {
+      position: fixed; top: 0; right: 0; left: 0; z-index: 1000;
+      padding: 0 0;
+      transition: background .35s, box-shadow .35s, padding .35s;
+    }
+    .navbar.scrolled {
+      background: var(--white);
+      box-shadow: 0 2px 24px rgba(0,0,0,.10);
+      padding: 0;
+    }
+    .navbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 80px;
+    }
+    .navbar.scrolled .navbar-inner { height: 68px; }
+
+    .logo-wrap { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .logo-svg { height: 54px; width: auto; transition: height .3s; }
+    .navbar.scrolled .logo-svg { height: 44px; }
+
+    .nav-links {
+      display: flex; align-items: center; gap: 4px;
+      list-style: none;
+    }
+    .nav-links a {
+      display: block; padding: 8px 16px;
+      font-weight: 600; font-size: .92rem;
+      color: var(--white); text-decoration: none;
+      border-radius: var(--radius-full);
+      transition: var(--transition);
+    }
+    .navbar.scrolled .nav-links a { color: var(--neutral-700); }
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: rgba(255,255,255,.18);
+      color: var(--white);
+    }
+    .navbar.scrolled .nav-links a:hover,
+    .navbar.scrolled .nav-links a.active {
+      background: var(--blue-50);
+      color: var(--blue-600);
+    }
+
+    .nav-cta {
+      display: flex; align-items: center; gap: 12px;
+    }
+    .nav-phone {
+      display: flex; align-items: center; gap: 6px;
+      font-weight: 700; font-size: .88rem;
+      color: var(--white); text-decoration: none;
+      transition: var(--transition);
+    }
+    .navbar.scrolled .nav-phone { color: var(--blue-600); }
+    .nav-phone:hover { opacity: .8; }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      background: none; border: none; cursor: pointer; padding: 8px;
+    }
+    .hamburger span {
+      display: block; width: 24px; height: 2px;
+      background: var(--white); border-radius: 2px; transition: var(--transition);
+    }
+    .navbar.scrolled .hamburger span { background: var(--neutral-800); }
+
+    .mobile-menu {
+      display: none; position: fixed; inset: 0; z-index: 999;
+      background: rgba(0,0,0,.5); backdrop-filter: blur(4px);
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu-panel {
+      position: absolute; top: 0; right: 0; bottom: 0;
+      width: min(320px, 85vw); background: var(--white);
+      padding: 32px 24px; overflow-y: auto;
+      display: flex; flex-direction: column; gap: 8px;
+      box-shadow: var(--shadow-xl);
+    }
+    .mobile-menu-panel a {
+      display: flex; align-items: center; gap: 12px;
+      padding: 14px 16px; border-radius: var(--radius-md);
+      font-weight: 600; font-size: .95rem;
+      color: var(--neutral-800); text-decoration: none;
+      transition: var(--transition);
+    }
+    .mobile-menu-panel a:hover { background: var(--blue-50); color: var(--blue-600); }
+    .mobile-close {
+      align-self: flex-end; background: none; border: none;
+      font-size: 1.4rem; color: var(--neutral-600); cursor: pointer;
+      margin-bottom: 16px;
+    }
+
+    /* ─── HERO ─── */
+    #hero {
+      position: relative; min-height: 100vh;
+      display: flex; align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; z-index: 0;
+    }
+    .hero-bg img {
+      width: 100%; height: 100%; object-fit: cover;
+      transform: scale(1.05); animation: zoomOut 12s ease forwards;
+    }
+    @keyframes zoomOut { to { transform: scale(1); } }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        135deg,
+        rgba(13,31,92,.90) 0%,
+        rgba(26,46,122,.82) 40%,
+        rgba(26,46,122,.65) 70%,
+        rgba(13,31,92,.80) 100%
+      );
+    }
+    .hero-pattern {
+      position: absolute; inset: 0; z-index: 1; opacity: .04;
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      width: 100%; padding-top: 80px;
+    }
+    .hero-inner {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 64px; align-items: center;
+    }
+    .hero-text { animation: fadeInUp .8s ease both; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(245,188,32,.15); border: 1px solid rgba(245,188,32,.4);
+      color: var(--gold-300); padding: 8px 20px;
+      border-radius: var(--radius-full); font-size: .85rem; font-weight: 600;
+      margin-bottom: 24px; backdrop-filter: blur(8px);
+    }
+    .hero-title {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 900; color: var(--white);
+      line-height: 1.15; margin-bottom: 12px;
+    }
+    .hero-title .highlight {
+      color: var(--gold-400);
+      text-shadow: 0 0 40px rgba(245,188,32,.5);
+    }
+    .hero-subtitle {
+      font-size: 1.4rem; font-weight: 700;
+      color: rgba(255,255,255,.85); margin-bottom: 20px;
+    }
+    .hero-desc {
+      font-size: 1.05rem; color: rgba(255,255,255,.72);
+      line-height: 1.8; margin-bottom: 40px; max-width: 480px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 16px; margin-bottom: 48px; }
+    .hero-stats {
+      display: flex; gap: 40px; flex-wrap: wrap;
+    }
+    .hero-stat { text-align: center; }
+    .hero-stat-num {
+      font-size: 2rem; font-weight: 900;
+      color: var(--gold-400); line-height: 1;
+    }
+    .hero-stat-label { font-size: .82rem; color: rgba(255,255,255,.65); margin-top: 4px; }
+
+    .hero-card-wrap {
+      animation: fadeInUp 1s ease .2s both;
+    }
+    .hero-card {
+      background: rgba(255,255,255,.10);
+      border: 1px solid rgba(255,255,255,.18);
+      backdrop-filter: blur(20px);
+      border-radius: var(--radius-xl);
+      padding: 32px;
+      color: var(--white);
+    }
+    .hero-card-title {
+      font-size: 1.1rem; font-weight: 700; margin-bottom: 20px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .quick-search { display: flex; flex-direction: column; gap: 12px; }
+    .qs-field label {
+      display: block; font-size: .78rem; font-weight: 600;
+      color: rgba(255,255,255,.7); margin-bottom: 6px;
+      text-transform: uppercase; letter-spacing: .08em;
+    }
+    .qs-field input, .qs-field select {
+      width: 100%; background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: var(--radius-md); padding: 12px 16px;
+      color: var(--white); font-family: inherit; font-size: .9rem;
+      outline: none; transition: var(--transition); direction: rtl;
+    }
+    .qs-field input::placeholder { color: rgba(255,255,255,.5); }
+    .qs-field input:focus, .qs-field select:focus {
+      border-color: var(--gold-400);
+      background: rgba(255,255,255,.18);
+    }
+    .qs-field select option { color: var(--neutral-800); background: var(--white); }
+    .qs-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(32px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ─── MARQUEE ─── */
+    .marquee-bar {
+      background: linear-gradient(90deg, var(--blue-900), var(--blue-800));
+      padding: 14px 0; overflow: hidden;
+    }
+    .marquee-track {
+      display: flex; gap: 64px; white-space: nowrap;
+      animation: marquee 30s linear infinite;
+    }
+    @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .marquee-item {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-size: .85rem; font-weight: 600; color: rgba(255,255,255,.80);
+      flex-shrink: 0;
+    }
+    .marquee-item i { color: var(--gold-400); }
+
+    /* ─── ABOUT ─── */
+    #about { background: var(--neutral-50); }
+    .about-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center;
+    }
+    .about-img-wrap { position: relative; }
+    .about-img {
+      width: 100%; border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-xl); object-fit: cover; aspect-ratio: 4/5;
+    }
+    .about-badge-float {
+      position: absolute; bottom: -24px; right: -24px;
+      background: var(--white); border-radius: var(--radius-lg);
+      padding: 20px 28px; box-shadow: var(--shadow-lg);
+      text-align: center;
+    }
+    .about-badge-num { font-size: 2.2rem; font-weight: 900; color: var(--blue-600); line-height: 1; }
+    .about-badge-txt { font-size: .8rem; color: var(--neutral-500); font-weight: 600; }
+    .about-badge-float2 {
+      position: absolute; top: 32px; left: -24px;
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      border-radius: var(--radius-lg); padding: 16px 22px;
+      box-shadow: var(--shadow-blue); color: var(--white); text-align: center;
+    }
+    .about-badge-float2 .num { font-size: 1.6rem; font-weight: 900; }
+    .about-badge-float2 .txt { font-size: .75rem; opacity: .85; }
+    .about-text {}
+    .about-text p { color: var(--neutral-600); line-height: 1.9; margin-bottom: 16px; }
+    .vision-mission {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 16px; margin: 32px 0;
+    }
+    .vm-card {
+      background: var(--white); border-radius: var(--radius-md);
+      padding: 20px; border-right: 4px solid var(--blue-600);
+      box-shadow: var(--shadow-sm);
+    }
+    .vm-card.gold { border-right-color: var(--gold-500); }
+    .vm-card-title {
+      display: flex; align-items: center; gap: 8px;
+      font-weight: 700; font-size: .9rem; color: var(--blue-800);
+      margin-bottom: 8px;
+    }
+    .vm-card p { font-size: .88rem; color: var(--neutral-600); line-height: 1.7; }
+    .why-us { display: flex; flex-direction: column; gap: 14px; }
+    .why-item {
+      display: flex; align-items: flex-start; gap: 14px;
+    }
+    .why-icon {
+      width: 40px; height: 40px; flex-shrink: 0;
+      background: var(--blue-50); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--blue-600); font-size: .9rem;
+    }
+    .why-text strong { display: block; font-weight: 700; font-size: .9rem; margin-bottom: 2px; }
+    .why-text span { font-size: .84rem; color: var(--neutral-500); }
+
+    /* ─── SERVICES ─── */
+    #services { background: var(--white); }
+    .services-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .service-card {
+      background: var(--white); border-radius: var(--radius-lg);
+      padding: 32px 28px; border: 1px solid var(--neutral-200);
+      transition: var(--transition); cursor: default;
+      position: relative; overflow: hidden;
+    }
+    .service-card::before {
+      content: ''; position: absolute; top: 0; right: 0; left: 0; height: 4px;
+      background: linear-gradient(90deg, var(--blue-600), var(--blue-400));
+      transform: scaleX(0); transform-origin: right;
+      transition: transform .35s ease;
+    }
+    .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: transparent; }
+    .service-card:hover::before { transform: scaleX(1); }
+    .service-icon {
+      width: 64px; height: 64px;
+      background: linear-gradient(135deg, var(--blue-50), var(--blue-100));
+      border-radius: var(--radius-md); display: flex; align-items: center;
+      justify-content: center; font-size: 1.5rem; color: var(--blue-600);
+      margin-bottom: 20px; transition: var(--transition);
+    }
+    .service-card:hover .service-icon {
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      color: var(--white);
+    }
+    .service-title { font-size: 1.05rem; font-weight: 700; color: var(--blue-900); margin-bottom: 10px; }
+    .service-desc { font-size: .88rem; color: var(--neutral-600); line-height: 1.75; }
+
+    /* ─── OFFERS ─── */
+    #offers { background: var(--neutral-50); }
+    .offers-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 28px;
+    }
+    .offer-card {
+      background: var(--white); border-radius: var(--radius-lg);
+      overflow: hidden; box-shadow: var(--shadow-md);
+      transition: var(--transition);
+    }
+    .offer-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-xl); }
+    .offer-img-wrap { position: relative; height: 200px; overflow: hidden; }
+    .offer-img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .offer-card:hover .offer-img { transform: scale(1.08); }
+    .offer-badge {
+      position: absolute; top: 16px; right: 16px;
+      background: var(--gold-400); color: var(--blue-900);
+      font-weight: 800; font-size: .78rem; padding: 4px 14px;
+      border-radius: var(--radius-full); text-transform: uppercase;
+    }
+    .offer-discount {
+      position: absolute; top: 16px; left: 16px;
+      background: var(--error); color: var(--white);
+      font-weight: 800; font-size: .88rem; padding: 4px 12px;
+      border-radius: var(--radius-full);
+    }
+    .offer-body { padding: 24px; }
+    .offer-title { font-size: 1.1rem; font-weight: 800; color: var(--blue-900); margin-bottom: 8px; }
+    .offer-desc { font-size: .86rem; color: var(--neutral-600); margin-bottom: 16px; line-height: 1.7; }
+    .offer-price-row { display: flex; align-items: center; justify-content: space-between; }
+    .offer-price { font-size: 1.5rem; font-weight: 900; color: var(--blue-600); }
+    .offer-orig { font-size: .85rem; color: var(--neutral-400); text-decoration: line-through; }
+    .offer-empty {
+      text-align: center; padding: 80px 20px; color: var(--neutral-500);
+    }
+    .offer-empty i { font-size: 3rem; margin-bottom: 16px; opacity: .4; }
+
+    /* ─── DESTINATIONS ─── */
+    #destinations { background: var(--white); }
+    .dest-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .dest-card {
+      position: relative; border-radius: var(--radius-lg);
+      overflow: hidden; aspect-ratio: 4/3; cursor: pointer;
+    }
+    .dest-card:first-child {
+      grid-column: span 2; aspect-ratio: 16/9;
+    }
+    .dest-img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+    .dest-card:hover .dest-img { transform: scale(1.1); }
+    .dest-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(13,31,92,.88) 0%, transparent 55%);
+      transition: var(--transition);
+    }
+    .dest-card:hover .dest-overlay { background: linear-gradient(to top, rgba(13,31,92,.95) 0%, rgba(13,31,92,.3) 55%); }
+    .dest-info {
+      position: absolute; bottom: 0; right: 0; left: 0; padding: 24px;
+    }
+    .dest-tag {
+      display: inline-block; background: var(--gold-400); color: var(--blue-900);
+      font-size: .72rem; font-weight: 800; padding: 3px 12px;
+      border-radius: var(--radius-full); margin-bottom: 8px; text-transform: uppercase;
+    }
+    .dest-name { font-size: 1.4rem; font-weight: 800; color: var(--white); }
+    .dest-card:first-child .dest-name { font-size: 1.8rem; }
+    .dest-country { font-size: .88rem; color: rgba(255,255,255,.75); }
+    .dest-btn {
+      display: none; margin-top: 12px;
+    }
+    .dest-card:hover .dest-btn { display: inline-flex; }
+
+    /* ─── TESTIMONIALS ─── */
+    #testimonials { background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-800) 100%); }
+    #testimonials .section-title { color: var(--white); }
+    #testimonials .section-desc { color: rgba(255,255,255,.7); }
+    #testimonials .section-label { background: rgba(245,188,32,.15); color: var(--gold-300); }
+
+    .testi-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .testi-card {
+      background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius-lg); padding: 28px;
+      backdrop-filter: blur(12px); transition: var(--transition);
+    }
+    .testi-card:hover { background: rgba(255,255,255,.12); transform: translateY(-4px); }
+    .testi-stars { color: var(--gold-400); font-size: 1rem; margin-bottom: 16px; }
+    .testi-comment {
+      font-size: .92rem; color: rgba(255,255,255,.85);
+      line-height: 1.8; margin-bottom: 20px; font-style: italic;
+    }
+    .testi-author { display: flex; align-items: center; gap: 12px; }
+    .testi-avatar {
+      width: 44px; height: 44px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 1.1rem; color: var(--white); flex-shrink: 0;
+    }
+    .testi-name { font-weight: 700; font-size: .9rem; color: var(--white); }
+    .testi-loc { font-size: .78rem; color: rgba(255,255,255,.6); }
+    .testi-empty {
+      text-align: center; padding: 60px 20px; color: rgba(255,255,255,.5);
+    }
+
+    /* ─── CONTACT ─── */
+    #contact { background: var(--neutral-50); }
+    .contact-grid {
+      display: grid; grid-template-columns: 1fr 1.4fr;
+      gap: 64px; align-items: start;
+    }
+    .contact-info {}
+    .contact-info-title {
+      font-size: 1.6rem; font-weight: 800; color: var(--blue-900); margin-bottom: 8px;
+    }
+    .contact-info-desc { color: var(--neutral-600); margin-bottom: 32px; line-height: 1.75; }
+    .contact-items { display: flex; flex-direction: column; gap: 20px; }
+    .contact-item { display: flex; align-items: flex-start; gap: 16px; }
+    .contact-icon {
+      width: 48px; height: 48px; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      border-radius: var(--radius-md); display: flex;
+      align-items: center; justify-content: center;
+      color: var(--white); font-size: 1rem;
+      box-shadow: var(--shadow-blue);
+    }
+    .contact-detail strong { display: block; font-weight: 700; color: var(--blue-900); margin-bottom: 2px; }
+    .contact-detail span, .contact-detail a {
+      font-size: .9rem; color: var(--neutral-600); text-decoration: none;
+    }
+    .contact-detail a:hover { color: var(--blue-600); }
+
+    .social-links { display: flex; gap: 12px; margin-top: 32px; }
+    .social-link {
+      width: 40px; height: 40px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none; font-size: .95rem; transition: var(--transition);
+      border: 2px solid var(--neutral-200);
+      color: var(--neutral-600);
+    }
+    .social-link:hover { background: var(--blue-600); border-color: var(--blue-600); color: var(--white); transform: translateY(-3px); }
+
+    .contact-form-wrap {
+      background: var(--white); border-radius: var(--radius-xl);
+      padding: 40px; box-shadow: var(--shadow-lg);
+    }
+    .contact-form-title { font-size: 1.3rem; font-weight: 800; color: var(--blue-900); margin-bottom: 24px; }
+    .form-group { margin-bottom: 20px; }
+    .form-group label {
+      display: block; font-weight: 600; font-size: .88rem;
+      color: var(--neutral-700); margin-bottom: 8px;
+    }
+    .form-group input, .form-group textarea {
+      width: 100%; padding: 13px 16px;
+      border: 1.5px solid var(--neutral-200); border-radius: var(--radius-md);
+      font-family: inherit; font-size: .92rem; color: var(--neutral-800);
+      background: var(--neutral-50); outline: none;
+      transition: var(--transition); direction: rtl;
+    }
+    .form-group input:focus, .form-group textarea:focus {
+      border-color: var(--blue-500);
+      background: var(--white);
+      box-shadow: 0 0 0 4px rgba(43,76,179,.08);
+    }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-success {
+      display: none; text-align: center; padding: 20px;
+      background: rgba(16,185,129,.08); border-radius: var(--radius-md);
+      color: var(--success); font-weight: 600; margin-top: 16px;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--blue-900); color: rgba(255,255,255,.8);
+      padding: 64px 0 0;
+    }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr;
+      gap: 48px; margin-bottom: 48px;
+    }
+    .footer-about {}
+    .footer-logo { height: 52px; width: auto; margin-bottom: 16px; filter: brightness(0) invert(1); }
+    .footer-about-text { font-size: .88rem; line-height: 1.8; opacity: .75; margin-bottom: 20px; }
+    .footer-social { display: flex; gap: 10px; }
+    .footer-social a {
+      width: 36px; height: 36px; border-radius: 50%;
+      border: 1px solid rgba(255,255,255,.2);
+      display: flex; align-items: center; justify-content: center;
+      color: rgba(255,255,255,.7); text-decoration: none; font-size: .85rem;
+      transition: var(--transition);
+    }
+    .footer-social a:hover { background: var(--blue-600); border-color: var(--blue-600); color: var(--white); }
+
+    .footer-col-title {
+      font-weight: 700; font-size: 1rem; color: var(--white);
+      margin-bottom: 20px; position: relative; padding-bottom: 12px;
+    }
+    .footer-col-title::after {
+      content: ''; position: absolute; bottom: 0; right: 0;
+      width: 32px; height: 2px; background: var(--gold-400);
+    }
+    .footer-links { display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a {
+      color: rgba(255,255,255,.7); text-decoration: none; font-size: .88rem;
+      transition: var(--transition); display: flex; align-items: center; gap: 8px;
+    }
+    .footer-links a:hover { color: var(--gold-400); padding-right: 6px; }
+    .footer-contact-items { display: flex; flex-direction: column; gap: 14px; }
+    .footer-contact-item { display: flex; align-items: flex-start; gap: 12px; }
+    .footer-contact-item i { color: var(--gold-400); font-size: .9rem; margin-top: 2px; flex-shrink: 0; }
+    .footer-contact-item span { font-size: .86rem; opacity: .8; line-height: 1.6; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.1);
+      padding: 20px 0; display: flex;
+      justify-content: space-between; align-items: center;
+      font-size: .82rem; opacity: .65; flex-wrap: wrap; gap: 8px;
+    }
+
+    /* ─── ADMIN PANEL ─── */
+    #admin-panel {
+      display: none; position: fixed; inset: 0; z-index: 2000;
+      background: var(--neutral-100);
+    }
+    #admin-panel.open { display: flex; }
+    .admin-sidebar {
+      width: 260px; flex-shrink: 0;
+      background: var(--blue-900); padding: 0;
+      display: flex; flex-direction: column;
+      overflow-y: auto;
+    }
+    .admin-logo-area {
+      padding: 24px 20px; border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+    .admin-logo-area h2 { color: var(--white); font-size: 1rem; font-weight: 700; }
+    .admin-logo-area p { color: rgba(255,255,255,.5); font-size: .78rem; margin-top: 2px; }
+    .admin-nav { display: flex; flex-direction: column; padding: 16px 12px; flex: 1; }
+    .admin-nav-item {
+      display: flex; align-items: center; gap: 12px;
+      padding: 12px 16px; border-radius: var(--radius-md);
+      font-size: .9rem; font-weight: 600; color: rgba(255,255,255,.7);
+      cursor: pointer; transition: var(--transition); margin-bottom: 2px;
+      border: none; background: none; font-family: inherit; width: 100%; text-align: right;
+    }
+    .admin-nav-item:hover,
+    .admin-nav-item.active {
+      background: rgba(255,255,255,.1); color: var(--white);
+    }
+    .admin-nav-item.active { background: var(--blue-600); color: var(--white); }
+    .admin-nav-item i { width: 18px; text-align: center; }
+    .admin-close-btn {
+      margin: 16px 12px; padding: 10px 16px;
+      background: rgba(239,68,68,.15); color: rgba(255,100,100,.9);
+      border: 1px solid rgba(239,68,68,.3); border-radius: var(--radius-md);
+      font-family: inherit; font-size: .85rem; font-weight: 600; cursor: pointer;
+      display: flex; align-items: center; gap: 8px; justify-content: center;
+      transition: var(--transition);
+    }
+    .admin-close-btn:hover { background: rgba(239,68,68,.3); }
+
+    .admin-main {
+      flex: 1; overflow-y: auto; padding: 32px;
+    }
+    .admin-section { display: none; }
+    .admin-section.active { display: block; }
+    .admin-section-title {
+      font-size: 1.4rem; font-weight: 800; color: var(--blue-900);
+      margin-bottom: 24px; display: flex; align-items: center; justify-content: space-between;
+    }
+
+    .admin-table-wrap { overflow-x: auto; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); }
+    .admin-table {
+      width: 100%; border-collapse: collapse;
+      background: var(--white); font-size: .88rem;
+    }
+    .admin-table th {
+      background: var(--blue-900); color: var(--white);
+      padding: 14px 16px; text-align: right;
+      font-weight: 600; white-space: nowrap;
+    }
+    .admin-table td { padding: 13px 16px; border-bottom: 1px solid var(--neutral-200); vertical-align: middle; }
+    .admin-table tr:hover td { background: var(--blue-50); }
+    .admin-table td img { height: 48px; border-radius: 6px; object-fit: cover; }
+    .admin-badge-on { background: rgba(16,185,129,.1); color: var(--success); padding: 3px 10px; border-radius: var(--radius-full); font-size: .76rem; font-weight: 700; }
+    .admin-badge-off { background: rgba(239,68,68,.1); color: var(--error); padding: 3px 10px; border-radius: var(--radius-full); font-size: .76rem; font-weight: 700; }
+
+    .btn-danger { background: rgba(239,68,68,.1); color: var(--error); border: none; padding: 6px 14px; border-radius: var(--radius-sm); cursor: pointer; font-family: inherit; font-size: .82rem; font-weight: 600; transition: var(--transition); }
+    .btn-danger:hover { background: var(--error); color: var(--white); }
+    .btn-edit { background: rgba(43,76,179,.1); color: var(--blue-600); border: none; padding: 6px 14px; border-radius: var(--radius-sm); cursor: pointer; font-family: inherit; font-size: .82rem; font-weight: 600; transition: var(--transition); }
+    .btn-edit:hover { background: var(--blue-600); color: var(--white); }
+
+    .admin-form { background: var(--white); border-radius: var(--radius-lg); padding: 28px; box-shadow: var(--shadow-sm); margin-bottom: 24px; }
+    .admin-form-title { font-size: 1rem; font-weight: 700; color: var(--blue-900); margin-bottom: 20px; border-bottom: 2px solid var(--blue-50); padding-bottom: 12px; }
+    .admin-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .admin-form-group { margin-bottom: 16px; }
+    .admin-form-group label { display: block; font-size: .82rem; font-weight: 600; color: var(--neutral-700); margin-bottom: 6px; }
+    .admin-form-group input,
+    .admin-form-group textarea,
+    .admin-form-group select {
+      width: 100%; padding: 10px 14px;
+      border: 1.5px solid var(--neutral-200); border-radius: var(--radius-sm);
+      font-family: inherit; font-size: .88rem; outline: none; direction: rtl;
+      transition: var(--transition); background: var(--neutral-50);
+    }
+    .admin-form-group input:focus,
+    .admin-form-group textarea:focus,
+    .admin-form-group select:focus { border-color: var(--blue-500); background: var(--white); }
+    .admin-form-group textarea { min-height: 80px; resize: vertical; }
+    .admin-form-group.full { grid-column: span 2; }
+
+    .admin-msg-card { background: var(--white); border-radius: var(--radius-md); padding: 20px; margin-bottom: 12px; box-shadow: var(--shadow-sm); border-right: 4px solid var(--blue-400); }
+    .admin-msg-card.unread { border-right-color: var(--gold-500); }
+    .admin-msg-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .admin-msg-name { font-weight: 700; color: var(--blue-900); }
+    .admin-msg-date { font-size: .78rem; color: var(--neutral-500); }
+    .admin-msg-info { font-size: .84rem; color: var(--neutral-600); margin-bottom: 8px; }
+    .admin-msg-text { font-size: .88rem; color: var(--neutral-700); line-height: 1.7; }
+
+    .admin-stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 32px; }
+    .admin-stat-card { background: var(--white); border-radius: var(--radius-md); padding: 20px; box-shadow: var(--shadow-sm); }
+    .admin-stat-icon { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1rem; margin-bottom: 12px; }
+    .admin-stat-num { font-size: 1.8rem; font-weight: 900; color: var(--blue-900); }
+    .admin-stat-label { font-size: .8rem; color: var(--neutral-500); font-weight: 600; }
+
+    /* ─── MODALS ─── */
+    .modal-overlay {
+      display: none; position: fixed; inset: 0; z-index: 3000;
+      background: rgba(0,0,0,.5); backdrop-filter: blur(4px);
+      align-items: center; justify-content: center; padding: 24px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: var(--white); border-radius: var(--radius-xl);
+      padding: 32px; max-width: 560px; width: 100%;
+      max-height: 90vh; overflow-y: auto;
+      box-shadow: var(--shadow-xl); animation: scaleIn .2s ease both;
+    }
+    @keyframes scaleIn { from { transform: scale(.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+    .modal-title { font-size: 1.2rem; font-weight: 800; color: var(--blue-900); }
+    .modal-close { background: none; border: none; font-size: 1.2rem; color: var(--neutral-500); cursor: pointer; transition: var(--transition); }
+    .modal-close:hover { color: var(--error); }
+
+    /* ─── SCROLL TO TOP ─── */
+    #scroll-top {
+      position: fixed; bottom: 32px; left: 32px; z-index: 900;
+      width: 48px; height: 48px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-600), var(--blue-800));
+      color: var(--white); border: none; cursor: pointer; font-size: 1.1rem;
+      box-shadow: var(--shadow-blue); display: none; align-items: center;
+      justify-content: center; transition: var(--transition);
+    }
+    #scroll-top.visible { display: flex; }
+    #scroll-top:hover { transform: translateY(-3px); }
+
+    /* ─── ADMIN TRIGGER ─── */
+    #admin-trigger {
+      position: fixed; bottom: 32px; right: 32px; z-index: 900;
+      width: 48px; height: 48px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-700));
+      color: var(--blue-900); border: none; cursor: pointer; font-size: 1rem;
+      box-shadow: 0 4px 20px rgba(224,168,0,.4);
+      display: flex; align-items: center; justify-content: center;
+      transition: var(--transition); opacity: .7;
+    }
+    #admin-trigger:hover { opacity: 1; transform: rotate(20deg); }
+
+    /* ─── LOADING ─── */
+    .loading-spinner {
+      display: flex; justify-content: center; align-items: center; padding: 48px;
+    }
+    .spinner {
+      width: 40px; height: 40px; border: 3px solid var(--neutral-200);
+      border-top-color: var(--blue-600); border-radius: 50%;
+      animation: spin .7s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+      .dest-grid { grid-template-columns: 1fr 1fr; }
+      .dest-card:first-child { grid-column: span 2; }
+      .admin-stats-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .section-pad { padding: 64px 0; }
+      .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+      .hero-card-wrap { display: none; }
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .about-img-wrap { display: none; }
+      .vision-mission { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .dest-grid { grid-template-columns: 1fr; }
+      .dest-card:first-child { grid-column: span 1; }
+      .nav-links, .nav-phone { display: none; }
+      .hamburger { display: flex; }
+      .form-row { grid-template-columns: 1fr; }
+      .admin-sidebar { width: 220px; }
+      .admin-stats-grid { grid-template-columns: 1fr 1fr; }
+      .admin-form-grid { grid-template-columns: 1fr; }
+      .admin-form-group.full { grid-column: span 1; }
+    }
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero-stats { gap: 24px; }
+      .admin-sidebar { display: none; }
+      .admin-stats-grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════ NAVBAR ═══════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="#hero" class="logo-wrap">
+        <svg class="logo-svg" viewBox="0 0 450 160" xmlns="http://www.w3.org/2000/svg">
+          <!-- Arabic calligraphy style logo: "شنغهاي" -->
+          <g fill="#2B4CB3">
+            <!-- Main body/suitcase shape on left -->
+            <rect x="10" y="60" width="110" height="75" rx="18" ry="18"/>
+            <rect x="30" y="48" width="70" height="22" rx="8" ry="8"/>
+            <!-- Plane cutout area -->
+            <rect x="10" y="60" width="110" height="75" rx="18" ry="18" fill="#2B4CB3"/>
+            <!-- Arabic letters style shapes -->
+            <rect x="135" y="50" width="50" height="85" rx="12" ry="12"/>
+            <rect x="200" y="50" width="45" height="55" rx="10" ry="10"/>
+            <rect x="200" y="115" width="45" height="20" rx="8" ry="8"/>
+            <rect x="258" y="50" width="48" height="85" rx="12" ry="12"/>
+            <rect x="318" y="50" width="52" height="85" rx="12" ry="12"/>
+          </g>
+          <!-- Pink diamonds -->
+          <g fill="#E91E8C">
+            <polygon points="360,22 372,34 360,46 348,34"/>
+            <polygon points="390,12 402,24 390,36 378,24"/>
+            <polygon points="415,22 427,34 415,46 403,34"/>
+            <polygon points="440,8 452,20 440,32 428,20"/>
+          </g>
+          <!-- Plane icon (white) inside suitcase area -->
+          <g fill="white" transform="translate(28,78)">
+            <path d="M60,18 L20,28 L10,35 L20,33 L30,42 L38,40 L32,30 L70,22 Z" opacity="0.9"/>
+            <path d="M50,30 L35,50 L42,49 L55,35 Z" opacity="0.7"/>
+          </g>
+          <!-- Bottom text -->
+          <text x="140" y="155" font-family="Cairo, Arial" font-size="22" font-weight="700" fill="#2B4CB3" direction="rtl" text-anchor="middle">للسفريات والسياحة</text>
+          <!-- Diamonds before text -->
+          <g fill="#E91E8C">
+            <polygon points="240,143 248,151 240,159 232,151"/>
+            <polygon points="255,143 263,151 255,159 247,151"/>
+            <polygon points="270,143 278,151 270,159 262,151"/>
+          </g>
+        </svg>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="active">الرئيسية</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#services">خدماتنا</a></li>
+        <li><a href="#offers">العروض</a></li>
+        <li><a href="#destinations">الوجهات</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="tel:01688617" class="nav-phone">
+          <i class="fas fa-phone"></i>
+          <span>01688617</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu-panel">
+    <button class="mobile-close" id="mobile-close"><i class="fas fa-times"></i></button>
+    <a href="#hero"><i class="fas fa-home"></i> الرئيسية</a>
+    <a href="#about"><i class="fas fa-info-circle"></i> من نحن</a>
+    <a href="#services"><i class="fas fa-concierge-bell"></i> خدماتنا</a>
+    <a href="#offers"><i class="fas fa-tags"></i> العروض</a>
+    <a href="#destinations"><i class="fas fa-map-marker-alt"></i> الوجهات</a>
+    <a href="#testimonials"><i class="fas fa-star"></i> آراء العملاء</a>
+    <a href="#contact"><i class="fas fa-envelope"></i> تواصل معنا</a>
+    <a href="tel:01688617" style="color:var(--blue-600)"><i class="fas fa-phone"></i> 01688617 - 737103025</a>
+  </div>
+</div>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="hero">
+  <div class="hero-bg">=
+    <img src="https://images.pexels.com/photos/2026324/pexels-photo-2026324.jpeg?autocompress&cs=tinysrgb&w=1920" alt="طائرة في السماء" />
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <i class="fas fa-plane"></i>
+            <span>شنغهاي للسفريات والسياحة</span>
+          </div>
+          <h1 class="hero-title">
+            رحلتك <span class="highlight">تبدأ</span><br/>معنا
+          </h1>
+          <p class="hero-subtitle">استمتع بتجربة سفر استثنائية</p>
+          <p class="hero-desc">
+            نقدم لك أفضل الخدمات السياحية من حجوزات الطيران والفنادق إلى البرامج السياحية المتكاملة وتأشيرات السفر لجميع وجهات العالم بأسعار تنافسية وخدمة احترافية.
+          </p>
+          <div class="hero-actions">
+            <a href="#offers" class="btn btn-gold">
+              <i class="fas fa-ticket-alt"></i>
+              احجز الآن
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-headset"></i>
+              تواصل معنا
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-num">1+</div>
+              <div class="hero-stat-label">سنوات خبرة</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">50K+</div>
+              <div class="hero-stat-label">عميل سعيد</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num">80+</div>
+              <div class="hero-stat-label">وجهة عالمية</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card-wrap">
+          <div class="hero-card">
+            <div class="hero-card-title">
+              <i class="fas fa-search" style="color:var(--gold-400)"></i>
+              ابحث عن رحلتك
+            </div>
+            <div class="quick-search">
+              <div class="qs-row">
+                <div class="qs-field">
+                  <label>من</label>
+                  <input type="text" placeholder="صنعاء" />
+                </div>
+                <div class="qs-field">
+                  <label>إلى</label>
+                  <input type="text" placeholder="الوجهة" />
+                </div>
+              </div>
+              <div class="qs-row">
+                <div class="qs-field">
+                  <label>تاريخ المغادرة</label>
+                  <input type="date" />
+                </div>
+                <div class="qs-field">
+                  <label>نوع الرحلة</label>
+                  <select>
+                    <option>ذهاب وإياب</option>
+                    <option>ذهاب فقط</option>
+                    <option>متعدد المدن</option>
+                  </select>
+                </div>
+              </div>
+              <div class="qs-field">
+                <label>عدد المسافرين</label>
+                <select>
+                  <option>1 مسافر</option>
+                  <option>2 مسافران</option>
+                  <option>3 مسافرين</option>
+                  <option>4 مسافرين أو أكثر</option>
+                </select>
+              </div>
+              <a href="#contact" class="btn btn-gold" style="width:100%;justify-content:center">
+                <i class="fas fa-search"></i> بحث عن الرحلات
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ MARQUEE ═══════════════ -->
+<div class="marquee-bar">
+  <div class="marquee-track" id="marquee-track">
+    <span class="marquee-item"><i class="fas fa-plane-departure"></i> حجوزات طيران دولية بأفضل الأسعار</span>
+    <span class="marquee-item"><i class="fas fa-passport"></i> استخراج تأشيرات لجميع الدول</span>
+    <span class="marquee-item"><i class="fas fa-kaaba"></i> عمرة مميزة طوال العام</span>
+    <span class="marquee-item"><i class="fas fa-hotel"></i> حجز فنادق 5 نجوم</span>
+    <span class="marquee-item"><i class="fas fa-globe"></i> برامج سياحية متكاملة</span>
+    <span class="marquee-item"><i class="fas fa-phone"></i> اتصل بنا: 01688617</span>
+    <span class="marquee-item"><i class="fas fa-map-marker-alt"></i> صنعاء - مجمع الشلال - الدور السادس</span>
+    <!-- Duplicate for seamless loop -->
+    <span class="marquee-item"><i class="fas fa-plane-departure"></i> حجوزات طيران دولية بأفضل الأسعار</span>
+    <span class="marquee-item"><i class="fas fa-passport"></i> استخراج تأشيرات لجميع الدول</span>
+    <span class="marquee-item"><i class="fas fa-kaaba"></i> عمرة مميزة طوال العام</span>
+    <span class="marquee-item"><i class="fas fa-hotel"></i> حجز فنادق 5 نجوم</span>
+    <span class="marquee-item"><i class="fas fa-globe"></i> برامج سياحية متكاملة</span>
+    <span class="marquee-item"><i class="fas fa-phone"></i>   اتصل بنا:01688617 - 737103025 </span>
+    <span class="marquee-item"><i class="fas fa-map-marker-alt"></i> صنعاء - مجمع الشلال - الدور السادس</span>
+  </div>
+</div>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about" class="section-pad">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <img src="https://images.pexels.com/photos/3769138/pexels-photo-3769138.jpeg?auto=compress&cs=tinysrgb&w=800" alt="فريق شنغهاي للسفريات" class="about-img" />
+        <div class="about-badge-float">
+          <div class="about-badge-num">1+</div>
+          <div class="about-badge-txt">سنوات من التميز</div>
+        </div>
+        <div class="about-badge-float2">
+          <div class="num">50K+</div>
+          <div class="txt">عميل سعيد</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <div class="section-header" style="text-align:right;margin-bottom:28px">
+          <div class="section-label"><i class="fas fa-info-circle"></i> من نحن</div>
+          <h2 class="section-title">شنغهاي للسفريات <span>والسياحة</span></h2>
+        </div>
+        <p>مكتب شنغهاي للسفريات والسياحة هو علامة تجارية رائدة في قطاع السياحة والسفر، تأسست بهدف تقديم أفضل الخدمات السياحية المتكاملة للأفراد والمجموعات والشركات.</p>
+        <p>نفخر بفريق متخصص وذو خبرة واسعة يعمل على مدار الساعة لضمان تجربة سفر لا تُنسى، مع الحرص على تلبية كل احتياجات عملائنا بأعلى معايير الجودة والاحترافية.</p>
+        <div class="vision-mission">
+          <div class="vm-card">
+            <div class="vm-card-title"><i class="fas fa-eye" style="color:var(--blue-600)"></i> رؤيتنا</div>
+            <p>أن نكون الخيار الأول والأكثر ثقة في مجال السياحة والسفر، ونوسع نطاق خدماتنا لتغطية كل الوجهات العالمية.</p>
+          </div>
+          <div class="vm-card gold">
+            <div class="vm-card-title"><i class="fas fa-bullseye" style="color:var(--gold-500)"></i> رسالتنا</div>
+            <p>تقديم تجارب سفر استثنائية تجمع بين الجودة والأسعار التنافسية والخدمة الشخصية المتميزة لكل عميل.</p>
+          </div>
+        </div>
+        <div class="why-us">
+          <div class="why-item">
+            <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+            <div class="why-text">
+              <strong>موثوقية وأمان</strong>
+              <span>خبرة في السوق مع سجل حافل من العملاء الراضين</span>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><i class="fas fa-tag"></i></div>
+            <div class="why-text">
+              <strong>أسعار تنافسية</strong>
+              <span>نضمن لك أفضل الأسعار بدون أي رسوم خفية أو مفاجآت</span>
+            </div>
+          </div>
+          <div class="why-item">
+            <div class="why-icon"><i class="fas fa-headset"></i></div>
+            <div class="why-text">
+              <strong>دعم 24/7</strong>
+              <span>فريق خدمة العملاء جاهز للمساعدة على مدار الساعة طوال الأسبوع</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ SERVICES ═══════════════ -->
+<section id="services" class="section-pad" style="background:var(--neutral-50)">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label"><i class="fas fa-concierge-bell"></i> خدماتنا</div>
+      <h2 class="section-title">نقدم لك <span>كل ما تحتاجه</span></h2>
+      <p class="section-desc">مجموعة شاملة من الخدمات السياحية المصممة لجعل رحلتك تجربة لا تُنسى</p>
+    </div>
+    <div class="services-grid" id="services-grid">
+      <div class="loading-spinner"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ OFFERS ═══════════════ -->
+<section id="offers" class="section-pad">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label"><i class="fas fa-tags"></i> العروض والإعلانات</div>
+      <h2 class="section-title">أحدث <span>العروض السياحية</span></h2>
+      <p class="section-desc">استفد من عروضنا الحصرية وباقاتنا المميزة المصممة لتناسب جميع الميزانيات</p>
+    </div>
+    <div class="offers-grid" id="offers-grid">
+      <div class="loading-spinner"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ DESTINATIONS ═══════════════ -->
+<section id="destinations" class="section-pad" style="background:var(--neutral-50)">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label"><i class="fas fa-globe"></i> الوجهات</div>
+      <h2 class="section-title">وجهات <span>سياحية مميزة</span></h2>
+      <p class="section-desc">اكتشف أجمل الوجهات السياحية في العالم مع مرشدين متخصصين وبرامج متكاملة</p>
+    </div>
+    <div class="dest-grid" id="dest-grid">
+      <div class="loading-spinner" style="grid-column:span 3"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+<section id="testimonials" class="section-pad">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label"><i class="fas fa-star"></i> آراء العملاء</div>
+      <h2 class="section-title">ماذا يقول <span style="color:var(--gold-400)">عملاؤنا</span></h2>
+      <p class="section-desc">آلاف العملاء وثقوا بنا لتنظيم رحلاتهم - هذه شهاداتهم الحقيقية</p>
+    </div>
+    <div class="testi-grid" id="testi-grid">
+      <div class="loading-spinner"><div class="spinner"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact" class="section-pad" style="background:var(--white)">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label"><i class="fas fa-envelope"></i> تواصل معنا</div>
+      <h2 class="section-title">نسعد <span>بخدمتك</span></h2>
+      <p class="section-desc">تواصل معنا الآن وسيرد عليك فريقنا المتخصص في أقرب وقت ممكن</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3 class="contact-info-title">بيانات التواصل</h3>
+        <p class="contact-info-desc">نحن دائماً هنا للمساعدة. تواصل معنا عبر أي قناة من قنوات التواصل أدناه.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-detail">
+              <strong>العنوان</strong>
+              <span>صنعاء - مجمع الشلال - المبنى الإداري - الدور السادس</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div class="contact-detail">
+              <strong>الهاتف</strong>
+              <a href="tel:01688617 - 737103025">01688617 - 737103025</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-detail">
+              <strong>البريد الإلكتروني</strong>
+              <a href="mailto:info@shanghaitravel.net">info@shanghaitravel.net</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div class="contact-detail">
+              <strong>ساعات العمل</strong>
+              <span>السبت - الخميس: 8 ص - 8 م</span>
+            </div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-link" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="إنستغرام"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="تيليغرام"><i class="fab fa-telegram-plane"></i></a>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <h3 class="contact-form-title"><i class="fas fa-paper-plane" style="color:var(--blue-600);margin-left:8px"></i> أرسل رسالة</h3>
+        <form id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name">الاسم الكامل *</label>
+              <input type="text" id="contact-name" placeholder="اسمك الكامل" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-phone">رقم الهاتف *</label>
+              <input type="tel" id="contact-phone" placeholder="رقم الهاتف" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contact-email">البريد الإلكتروني</label>
+            <input type="email" id="contact-email" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="contact-msg">رسالتك *</label>
+            <textarea id="contact-msg" placeholder="اكتب رسالتك هنا..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center" id="contact-btn">
+            <i class="fas fa-paper-plane"></i>
+            إرسال الرسالة
+          </button>
+          <div class="form-success" id="form-success">
+            <i class="fas fa-check-circle" style="font-size:1.5rem;display:block;margin-bottom:8px"></i>
+            شكراً لتواصلك معنا! سنرد عليك في أقرب وقت ممكن.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <svg class="footer-logo" viewBox="0 0 450 120" xmlns="http://www.w3.org/2000/svg">
+          <text x="5" y="70" font-family="Cairo,Arial" font-size="52" font-weight="900" fill="white">شنغهاي</text>
+          <text x="5" y="108" font-family="Cairo,Arial" font-size="28" font-weight="600" fill="rgba(255,255,255,0.7)">للسفريات والسياحة</text>
+        </svg>
+        <p class="footer-about-text">
+          شنغهاي للسفريات والسياحة - وجهتك الأولى لخدمات السفر المتكاملة. نوفر لك تجربة سفر استثنائية بأسعار تنافسية وخدمة احترافية لا مثيل لها.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="إنستغرام"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="تيليغرام"><i class="fab fa-telegram-plane"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title">روابط سريعة</h4>
+        <div class="footer-links">
+          <a href="#hero"><i class="fas fa-chevron-left"></i> الرئيسية</a>
+          <a href="#about"><i class="fas fa-chevron-left"></i> من نحن</a>
+          <a href="#services"><i class="fas fa-chevron-left"></i> خدماتنا</a>
+          <a href="#offers"><i class="fas fa-chevron-left"></i> العروض</a>
+          <a href="#destinations"><i class="fas fa-chevron-left"></i> الوجهات</a>
+          <a href="#contact"><i class="fas fa-chevron-left"></i> تواصل معنا</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title">خدماتنا</h4>
+        <div class="footer-links">
+          <a href="#services"><i class="fas fa-chevron-left"></i> حجوزات الطيران</a>
+          <a href="#services"><i class="fas fa-chevron-left"></i> التأشيرات</a>
+          <a href="#services"><i class="fas fa-chevron-left"></i> البرامج السياحية</a>
+          <a href="#services"><i class="fas fa-chevron-left"></i> حجز الفنادق</a>
+          <a href="#services"><i class="fas fa-chevron-left"></i> رحلات العمرة</a>
+          <a href="#services"><i class="fas fa-chevron-left"></i> تأمين السفر</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title">بيانات التواصل</h4>
+        <div class="footer-contact-items">
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>صنعاء - مجمع الشلال - المبنى الإداري - الدور السادس</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone"></i>
+            <span>01688617 - 737103025</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>info@shanghaitravel.net</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock"></i>
+            <span>السبت - الخميس: 8 ص - 8 م</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2024 شنغهاي للسفريات والسياحة. جميع الحقوق محفوظة.</span>
+      <span>صنعاء - الجمهورية اليمنية</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════ SCROLL TO TOP ═══════════════ -->
+<button id="scroll-top" aria-label="العودة للأعلى">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<!-- ═══════════════ ADMIN TRIGGER ═══════════════ -->
+<button id="admin-trigger" title="لوحة الإدارة">
+  <i class="fas fa-cog"></i>
+</button>
+
+<!-- ═══════════════ ADMIN PANEL ═══════════════ -->
+<div id="admin-panel">
+  <aside class="admin-sidebar">
+    <div class="admin-logo-area">
+      <h2>لوحة الإدارة</h2>
+      <p>شنغهاي للسفريات</p>
+    </div>
+    <nav class="admin-nav">
+      <button class="admin-nav-item active" onclick="showAdminSection('dashboard')">
+        <i class="fas fa-th-large"></i> لوحة التحكم
+      </button>
+      <button class="admin-nav-item" onclick="showAdminSection('offers-admin')">
+        <i class="fas fa-tags"></i> العروض
+      </button>
+      <button class="admin-nav-item" onclick="showAdminSection('services-admin')">
+        <i class="fas fa-concierge-bell"></i> الخدمات
+      </button>
+      <button class="admin-nav-item" onclick="showAdminSection('destinations-admin')">
+        <i class="fas fa-globe"></i> الوجهات
+      </button>
+      <button class="admin-nav-item" onclick="showAdminSection('testimonials-admin')">
+        <i class="fas fa-star"></i> التقييمات
+      </button>
+      <button class="admin-nav-item" onclick="showAdminSection('messages-admin')">
+        <i class="fas fa-envelope"></i> الرسائل
+        <span id="unread-badge" style="background:var(--error);color:white;border-radius:9999px;padding:1px 7px;font-size:.7rem;margin-right:auto"></span>
+      </button>
+    </nav>
+    <button class="admin-close-btn" onclick="closeAdmin()">
+      <i class="fas fa-times"></i> إغلاق اللوحة
+    </button>
+  </aside>
+
+  <main class="admin-main">
+    <!-- Dashboard -->
+    <div class="admin-section active" id="section-dashboard">
+      <div class="admin-section-title">لوحة التحكم الرئيسية</div>
+      <div class="admin-stats-grid" id="admin-stats-grid">
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(43,76,179,.1);color:var(--blue-600)"><i class="fas fa-tags"></i></div>
+          <div class="admin-stat-num" id="stat-offers">-</div>
+          <div class="admin-stat-label">العروض النشطة</div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(16,185,129,.1);color:var(--success)"><i class="fas fa-concierge-bell"></i></div>
+          <div class="admin-stat-num" id="stat-services">-</div>
+          <div class="admin-stat-label">الخدمات</div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(224,168,0,.1);color:var(--gold-600)"><i class="fas fa-globe"></i></div>
+          <div class="admin-stat-num" id="stat-destinations">-</div>
+          <div class="admin-stat-label">الوجهات</div>
+        </div>
+        <div class="admin-stat-card">
+          <div class="admin-stat-icon" style="background:rgba(239,68,68,.1);color:var(--error)"><i class="fas fa-envelope"></i></div>
+          <div class="admin-stat-num" id="stat-messages">-</div>
+          <div class="admin-stat-label">رسائل جديدة</div>
+        </div>
+      </div>
+      <div style="background:var(--white);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow-sm)">
+        <p style="color:var(--neutral-600);line-height:1.8">
+          مرحباً بك في لوحة إدارة موقع شنغهاي للسفريات والسياحة. يمكنك من هنا إدارة جميع محتويات الموقع من عروض وخدمات ووجهات وتقييمات ورسائل العملاء.
+        </p>
+        <div style="display:flex;gap:12px;margin-top:20px;flex-wrap:wrap">
+          <button class="btn btn-primary btn-sm" onclick="showAdminSection('offers-admin')"><i class="fas fa-plus"></i> إضافة عرض</button>
+          <button class="btn btn-outline-blue btn-sm" onclick="showAdminSection('messages-admin')"><i class="fas fa-envelope"></i> قراءة الرسائل</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Offers Admin -->
+    <div class="admin-section" id="section-offers-admin">
+      <div class="admin-section-title">
+        إدارة العروض
+        <button class="btn btn-primary btn-sm" onclick="openModal('offer-modal')">
+          <i class="fas fa-plus"></i> إضافة عرض
+        </button>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>الصورة</th><th>العنوان</th><th>السعر</th><th>الخصم</th><th>الحالة</th><th>الإجراءات</th></tr>
+          </thead>
+          <tbody id="offers-table-body">
+            <tr><td colspan="6" style="text-align:center;padding:40px;color:var(--neutral-500)">جاري التحميل...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Services Admin -->
+    <div class="admin-section" id="section-services-admin">
+      <div class="admin-section-title">
+        إدارة الخدمات
+        <button class="btn btn-primary btn-sm" onclick="openModal('service-modal')">
+          <i class="fas fa-plus"></i> إضافة خدمة
+        </button>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>الأيقونة</th><th>عنوان الخدمة</th><th>الوصف</th><th>الحالة</th><th>الإجراءات</th></tr>
+          </thead>
+          <tbody id="services-table-body">
+            <tr><td colspan="5" style="text-align:center;padding:40px;color:var(--neutral-500)">جاري التحميل...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Destinations Admin -->
+    <div class="admin-section" id="section-destinations-admin">
+      <div class="admin-section-title">
+        إدارة الوجهات
+        <button class="btn btn-primary btn-sm" onclick="openModal('dest-modal')">
+          <i class="fas fa-plus"></i> إضافة وجهة
+        </button>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>الصورة</th><th>الوجهة</th><th>الدولة</th><th>الوسم</th><th>الحالة</th><th>الإجراءات</th></tr>
+          </thead>
+          <tbody id="destinations-table-body">
+            <tr><td colspan="6" style="text-align:center;padding:40px;color:var(--neutral-500)">جاري التحميل...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Testimonials Admin -->
+    <div class="admin-section" id="section-testimonials-admin">
+      <div class="admin-section-title">
+        إدارة التقييمات
+        <button class="btn btn-primary btn-sm" onclick="openModal('testi-modal')">
+          <i class="fas fa-plus"></i> إضافة تقييم
+        </button>
+      </div>
+      <div class="admin-table-wrap">
+        <table class="admin-table">
+          <thead>
+            <tr><th>الاسم</th><th>التقييم</th><th>الموقع</th><th>التعليق</th><th>الإجراءات</th></tr>
+          </thead>
+          <tbody id="testimonials-table-body">
+            <tr><td colspan="5" style="text-align:center;padding:40px;color:var(--neutral-500)">جاري التحميل...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Messages Admin -->
+    <div class="admin-section" id="section-messages-admin">
+      <div class="admin-section-title">رسائل العملاء</div>
+      <div id="messages-list">
+        <div style="text-align:center;padding:40px;color:var(--neutral-500)">جاري التحميل...</div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- ═══════════════ MODALS ═══════════════ -->
+
+<!-- Offer Modal -->
+<div class="modal-overlay" id="offer-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title" id="offer-modal-title">إضافة عرض جديد</h3>
+      <button class="modal-close" onclick="closeModal('offer-modal')"><i class="fas fa-times"></i></button>
+    </div>
+    <form id="offer-form">
+      <input type="hidden" id="offer-id" />
+      <div class="admin-form-grid">
+        <div class="admin-form-group">
+          <label>عنوان العرض *</label>
+          <input type="text" id="offer-title" required placeholder="عنوان العرض" />
+        </div>
+        <div class="admin-form-group">
+          <label>الوسم (badge)</label>
+          <input type="text" id="offer-badge" placeholder="مثال: الأوفر، جديد" />
+        </div>
+        <div class="admin-form-group">
+          <label>السعر الحالي</label>
+          <input type="text" id="offer-price" placeholder="850 دولار" />
+        </div>
+        <div class="admin-form-group">
+          <label>السعر الأصلي</label>
+          <input type="text" id="offer-orig" placeholder="1200 دولار" />
+        </div>
+        <div class="admin-form-group">
+          <label>نسبة الخصم</label>
+          <input type="text" id="offer-discount" placeholder="30%" />
+        </div>
+        <div class="admin-form-group">
+          <label>الحالة</label>
+          <select id="offer-active">
+            <option value="true">نشط</option>
+            <option value="false">مخفي</option>
+          </select>
+        </div>
+        <div class="admin-form-group full">
+          <label>رابط الصورة</label>
+          <input type="url" id="offer-img" placeholder="https://..." />
+        </div>
+        <div class="admin-form-group full">
+          <label>الوصف</label>
+          <textarea id="offer-desc" placeholder="وصف العرض..."></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px">
+        <i class="fas fa-save"></i> حفظ العرض
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- Service Modal -->
+<div class="modal-overlay" id="service-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title" id="service-modal-title">إضافة خدمة جديدة</h3>
+      <button class="modal-close" onclick="closeModal('service-modal')"><i class="fas fa-times"></i></button>
+    </div>
+    <form id="service-form">
+      <input type="hidden" id="service-id" />
+      <div class="admin-form-group">
+        <label>عنوان الخدمة *</label>
+        <input type="text" id="service-title" required placeholder="عنوان الخدمة" />
+      </div>
+      <div class="admin-form-group">
+        <label>الأيقونة (Font Awesome class)</label>
+        <input type="text" id="service-icon" placeholder="plane" />
+        <small style="color:var(--neutral-500);font-size:.78rem">مثال: plane, hotel, passport, map</small>
+      </div>
+      <div class="admin-form-group">
+        <label>الوصف</label>
+        <textarea id="service-desc" placeholder="وصف الخدمة..."></textarea>
+      </div>
+      <div class="admin-form-group">
+        <label>الحالة</label>
+        <select id="service-active">
+          <option value="true">نشط</option>
+          <option value="false">مخفي</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px">
+        <i class="fas fa-save"></i> حفظ الخدمة
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- Destination Modal -->
+<div class="modal-overlay" id="dest-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title" id="dest-modal-title">إضافة وجهة سياحية</h3>
+      <button class="modal-close" onclick="closeModal('dest-modal')"><i class="fas fa-times"></i></button>
+    </div>
+    <form id="dest-form">
+      <input type="hidden" id="dest-id" />
+      <div class="admin-form-grid">
+        <div class="admin-form-group">
+          <label>اسم الوجهة *</label>
+          <input type="text" id="dest-name" required placeholder="مثال: الصين" />
+        </div>
+        <div class="admin-form-group">
+          <label>الدولة/المدن</label>
+          <input type="text" id="dest-country" placeholder="بكين - شنغهاي" />
+        </div>
+        <div class="admin-form-group">
+          <label>الوسم</label>
+          <input type="text" id="dest-tag" placeholder="وجهة مميزة" />
+        </div>
+        <div class="admin-form-group">
+          <label>الحالة</label>
+          <select id="dest-active">
+            <option value="true">نشط</option>
+            <option value="false">مخفي</option>
+          </select>
+        </div>
+        <div class="admin-form-group full">
+          <label>رابط الصورة</label>
+          <input type="url" id="dest-img" placeholder="https://..." />
+        </div>
+        <div class="admin-form-group full">
+          <label>الوصف</label>
+          <textarea id="dest-desc" placeholder="وصف الوجهة..."></textarea>
+        </div>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px">
+        <i class="fas fa-save"></i> حفظ الوجهة
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- Testimonial Modal -->
+<div class="modal-overlay" id="testi-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title" id="testi-modal-title">إضافة تقييم</h3>
+      <button class="modal-close" onclick="closeModal('testi-modal')"><i class="fas fa-times"></i></button>
+    </div>
+    <form id="testi-form">
+      <input type="hidden" id="testi-id" />
+      <div class="admin-form-group">
+        <label>اسم العميل *</label>
+        <input type="text" id="testi-name" required placeholder="اسم العميل" />
+      </div>
+      <div class="admin-form-group">
+        <label>المدينة/الموقع</label>
+        <input type="text" id="testi-loc" placeholder="صنعاء" />
+      </div>
+      <div class="admin-form-group">
+        <label>التقييم (1-5)</label>
+        <select id="testi-rating">
+          <option value="5">⭐⭐⭐⭐⭐ ممتاز</option>
+          <option value="4">⭐⭐⭐⭐ جيد جداً</option>
+          <option value="3">⭐⭐⭐ جيد</option>
+          <option value="2">⭐⭐ مقبول</option>
+          <option value="1">⭐ ضعيف</option>
+        </select>
+      </div>
+      <div class="admin-form-group">
+        <label>التعليق *</label>
+        <textarea id="testi-comment" required placeholder="تعليق العميل..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:8px">
+        <i class="fas fa-save"></i> حفظ التقييم
+      </button>
+    </form>
+  </div>
+</div>
+
+<script>
+  const SUPABASE_URL = 'https://ujagsvcmatdyxizxycjj.supabase.co';
+  const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVqYWdzdmNtYXRkeXhpenh5Y2pqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODEzNTc0MTQsImV4cCI6MjA5NjkzMzQxNH0.xDeCUkjBuEwI-qu1SnZ7umqPVmt9ue4IZ3ar3YwAWtE';
+
+  const HEADERS = {
+    'Content-Type': 'application/json',
+    'apikey': SUPABASE_ANON_KEY,
+    'Authorization': `Bearer ${SUPABASE_ANON_KEY}`,
+    'Prefer': 'return=representation'
+  };
+
+  async function sbFetch(table, method = 'GET', body = null, query = '') {
+    const url = `${SUPABASE_URL}/rest/v1/${table}${query}`;
+    const opts = { method, headers: { ...HEADERS } };
+    if (body) opts.body = JSON.stringify(body);
+    const res = await fetch(url, opts);
+    if (!res.ok) throw new Error(await res.text());
+    const text = await res.text();
+    return text ? JSON.parse(text) : [];
+  }
+
+  // ── ICON MAP ──
+  const ICON_MAP = {
+    plane: 'fa-plane', hotel: 'fa-hotel', passport: 'fa-passport',
+    map: 'fa-map-marked-alt', bus: 'fa-bus', shield: 'fa-shield-alt',
+    mosque: 'fa-mosque', briefcase: 'fa-briefcase', globe: 'fa-globe',
+    star: 'fa-star', heart: 'fa-heart', camera: 'fa-camera',
+  };
+  function getIcon(icon) {
+    if (!icon) return 'fa-concierge-bell';
+    return ICON_MAP[icon] || `fa-${icon}`;
+  }
+
+  // ── STARS ──
+  function stars(n) {
+    return Array.from({length: 5}, (_, i) =>
+      `<i class="fas fa-star" style="color:${i < n ? 'var(--gold-400)' : 'rgba(255,255,255,.2)'}"></i>`
+    ).join('');
+  }
+
+  // ── LOAD SERVICES ──
+  async function loadServices() {
+    const grid = document.getElementById('services-grid');
+    try {
+      const data = await sbFetch('services', 'GET', null, '?active=eq.true&order=display_order');
+      if (!data.length) { grid.innerHTML = '<p style="text-align:center;color:var(--neutral-500);padding:40px">لا توجد خدمات</p>'; return; }
+      grid.innerHTML = data.map(s => `
+        <div class="service-card">
+          <div class="service-icon"><i class="fas ${getIcon(s.icon)}"></i></div>
+          <h3 class="service-title">${s.title}</h3>
+          <p class="service-desc">${s.description || ''}</p>
+        </div>
+      `).join('');
+    } catch(e) { grid.innerHTML = '<p style="color:var(--error);text-align:center;padding:40px">خطأ في تحميل الخدمات</p>'; }
+  }
+
+  // ── LOAD OFFERS ──
+  async function loadOffers() {
+    const grid = document.getElementById('offers-grid');
+    try {
+      const data = await sbFetch('offers', 'GET', null, '?active=eq.true&order=created_at.desc');
+      if (!data.length) {
+        grid.innerHTML = `<div class="offer-empty" style="grid-column:span 4"><i class="fas fa-tags"></i><p>لا توجد عروض حالياً</p></div>`;
+        return;
+      }
+      grid.innerHTML = data.map(o => `
+        <div class="offer-card">
+          <div class="offer-img-wrap">
+            <img class="offer-img" src="${o.image_url || 'https://images.pexels.com/photos/2026324/pexels-photo-2026324.jpeg?auto=compress&cs=tinysrgb&w=800'}" alt="${o.title}" loading="lazy" />
+            ${o.badge ? `<div class="offer-badge">${o.badge}</div>` : ''}
+            ${o.discount ? `<div class="offer-discount">خصم ${o.discount}</div>` : ''}
+          </div>
+          <div class="offer-body">
+            <h3 class="offer-title">${o.title}</h3>
+            <p class="offer-desc">${o.description || ''}</p>
+            <div class="offer-price-row">
+              <div>
+                <div class="offer-price">${o.price || ''}</div>
+                ${o.original_price ? `<div class="offer-orig">${o.original_price}</div>` : ''}
+              </div>
+              <a href="#contact" class="btn btn-primary btn-sm">احجز الآن</a>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    } catch(e) { grid.innerHTML = '<p style="color:var(--error);text-align:center;padding:40px">خطأ في تحميل العروض</p>'; }
+  }
+
+  // ── LOAD DESTINATIONS ──
+  async function loadDestinations() {
+    const grid = document.getElementById('dest-grid');
+    try {
+      const data = await sbFetch('destinations', 'GET', null, '?active=eq.true&order=display_order');
+      if (!data.length) { grid.innerHTML = '<p style="color:var(--neutral-500);text-align:center;padding:40px;grid-column:span 3">لا توجد وجهات</p>'; return; }
+      grid.innerHTML = data.map((d, i) => `
+        <div class="dest-card ${i === 0 ? 'first' : ''}">
+          <img class="dest-img" src="${d.image_url || ''}" alt="${d.name}" loading="lazy" />
+          <div class="dest-overlay"></div>
+          <div class="dest-info">
+            ${d.tag ? `<div class="dest-tag">${d.tag}</div>` : ''}
+            <div class="dest-name">${d.name}</div>
+            <div class="dest-country">${d.country || ''}</div>
+            <a href="#contact" class="btn btn-gold btn-sm dest-btn">
+              <i class="fas fa-plane"></i> احجز رحلتك
+            </a>
+          </div>
+        </div>
+      `).join('');
+    } catch(e) { grid.innerHTML = '<p style="color:var(--error);text-align:center;padding:40px">خطأ في تحميل الوجهات</p>'; }
+  }
+
+  // ── LOAD TESTIMONIALS ──
+  async function loadTestimonials() {
+    const grid = document.getElementById('testi-grid');
+    try {
+      const data = await sbFetch('testimonials', 'GET', null, '?active=eq.true&order=created_at.desc');
+      if (!data.length) { grid.innerHTML = '<div class="testi-empty"><i class="fas fa-star"></i><p>لا توجد تقييمات</p></div>'; return; }
+      grid.innerHTML = data.map(t => `
+        <div class="testi-card">
+          <div class="testi-stars">${stars(t.rating)}</div>
+          <p class="testi-comment">"${t.comment}"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">${t.name.charAt(0)}</div>
+            <div>
+              <div class="testi-name">${t.name}</div>
+              <div class="testi-loc">${t.location || ''}</div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    } catch(e) { grid.innerHTML = '<div class="testi-empty">خطأ في تحميل التقييمات</div>'; }
+  }
+
+  // ── CONTACT FORM ──
+  document.getElementById('contact-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const btn = document.getElementById('contact-btn');
+    btn.disabled = true;
+    btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري الإرسال...';
+    try {
+      await sbFetch('contact_messages', 'POST', {
+        name: document.getElementById('contact-name').value,
+        phone: document.getElementById('contact-phone').value,
+        email: document.getElementById('contact-email').value,
+        message: document.getElementById('contact-msg').value,
+      });
+      document.getElementById('contact-form').reset();
+      document.getElementById('form-success').style.display = 'block';
+      setTimeout(() => document.getElementById('form-success').style.display = 'none', 5000);
+    } catch(err) { alert('حدث خطأ. يرجى المحاولة مرة أخرى.'); }
+    finally { btn.disabled = false; btn.innerHTML = '<i class="fas fa-paper-plane"></i> إرسال الرسالة'; }
+  });
+
+  // ── NAVBAR ──
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+    document.getElementById('scroll-top').classList.toggle('visible', window.scrollY > 300);
+  });
+
+  // Active nav link
+  const sections = ['hero','about','services','offers','destinations','testimonials','contact'];
+  window.addEventListener('scroll', () => {
+    let cur = '';
+    sections.forEach(id => {
+      const el = document.getElementById(id);
+      if (el && window.scrollY >= el.offsetTop - 100) cur = id;
+    });
+    document.querySelectorAll('#nav-links a').forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === `#${cur}`);
+    });
+  });
+
+  // Mobile menu
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.add('open');
+  });
+  document.getElementById('mobile-close').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.remove('open');
+  });
+  document.getElementById('mobile-menu').addEventListener('click', e => {
+    if (e.target === document.getElementById('mobile-menu')) {
+      document.getElementById('mobile-menu').classList.remove('open');
+    }
+  });
+  document.querySelectorAll('.mobile-menu-panel a').forEach(a => {
+    a.addEventListener('click', () => document.getElementById('mobile-menu').classList.remove('open'));
+  });
+
+  // Scroll top
+  document.getElementById('scroll-top').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // ── ADMIN PANEL ──
+  document.getElementById('admin-trigger').addEventListener('click', () => {
+    document.getElementById('admin-panel').classList.add('open');
+    loadAdminData();
+  });
+
+  function closeAdmin() {
+    document.getElementById('admin-panel').classList.remove('open');
+  }
+
+  function showAdminSection(id) {
+    document.querySelectorAll('.admin-section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.admin-nav-item').forEach(b => b.classList.remove('active'));
+    document.getElementById(`section-${id}`).classList.add('active');
+    const idx = ['dashboard','offers-admin','services-admin','destinations-admin','testimonials-admin','messages-admin'].indexOf(id);
+    document.querySelectorAll('.admin-nav-item')[idx]?.classList.add('active');
+  }
+
+  async function loadAdminData() {
+    loadAdminOffers();
+    loadAdminServices();
+    loadAdminDestinations();
+    loadAdminTestimonials();
+    loadAdminMessages();
+  }
+
+  // ── ADMIN: OFFERS ──
+  let offersData = [];
+  async function loadAdminOffers() {
+    const tbody = document.getElementById('offers-table-body');
+    try {
+      offersData = await sbFetch('offers', 'GET', null, '?order=created_at.desc');
+      document.getElementById('stat-offers').textContent = offersData.filter(o => o.active).length;
+      tbody.innerHTML = offersData.map(o => `
+        <tr>
+          <td>${o.image_url ? `<img src="${o.image_url}" alt="">` : '-'}</td>
+          <td><strong>${o.title}</strong></td>
+          <td>${o.price || '-'}</td>
+          <td>${o.discount || '-'}</td>
+          <td><span class="admin-badge-${o.active ? 'on' : 'off'}">${o.active ? 'نشط' : 'مخفي'}</span></td>
+          <td style="display:flex;gap:6px;flex-wrap:wrap">
+            <button class="btn-edit" onclick="editOffer('${o.id}')"><i class="fas fa-edit"></i> تعديل</button>
+            <button class="btn-danger" onclick="deleteOffer('${o.id}')"><i class="fas fa-trash"></i> حذف</button>
+          </td>
+        </tr>
+      `).join('') || '<tr><td colspan="6" style="text-align:center;padding:24px;color:var(--neutral-500)">لا توجد عروض</td></tr>';
+    } catch(e) { tbody.innerHTML = '<tr><td colspan="6" style="color:var(--error);text-align:center;padding:24px">خطأ في التحميل</td></tr>'; }
+  }
+
+  function editOffer(id) {
+    const o = offersData.find(x => x.id === id);
+    if (!o) return;
+    document.getElementById('offer-id').value = o.id;
+    document.getElementById('offer-title').value = o.title;
+    document.getElementById('offer-badge').value = o.badge || '';
+    document.getElementById('offer-price').value = o.price || '';
+    document.getElementById('offer-orig').value = o.original_price || '';
+    document.getElementById('offer-discount').value = o.discount || '';
+    document.getElementById('offer-img').value = o.image_url || '';
+    document.getElementById('offer-desc').value = o.description || '';
+    document.getElementById('offer-active').value = o.active.toString();
+    document.getElementById('offer-modal-title').textContent = 'تعديل العرض';
+    openModal('offer-modal');
+  }
+
+  async function deleteOffer(id) {
+    if (!confirm('هل تريد حذف هذا العرض؟')) return;
+    await sbFetch('offers', 'DELETE', null, `?id=eq.${id}`);
+    await loadAdminOffers(); loadOffers();
+  }
+
+  document.getElementById('offer-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const id = document.getElementById('offer-id').value;
+    const payload = {
+      title: document.getElementById('offer-title').value,
+      badge: document.getElementById('offer-badge').value,
+      price: document.getElementById('offer-price').value,
+      original_price: document.getElementById('offer-orig').value,
+      discount: document.getElementById('offer-discount').value,
+      image_url: document.getElementById('offer-img').value,
+      description: document.getElementById('offer-desc').value,
+      active: document.getElementById('offer-active').value === 'true',
+    };
+    if (id) {
+      await sbFetch('offers', 'PATCH', payload, `?id=eq.${id}`);
+    } else {
+      await sbFetch('offers', 'POST', payload);
+    }
+    closeModal('offer-modal');
+    document.getElementById('offer-form').reset();
+    document.getElementById('offer-id').value = '';
+    document.getElementById('offer-modal-title').textContent = 'إضافة عرض جديد';
+    await loadAdminOffers(); loadOffers();
+  });
+
+  // ── ADMIN: SERVICES ──
+  let servicesData = [];
+  async function loadAdminServices() {
+    const tbody = document.getElementById('services-table-body');
+    try {
+      servicesData = await sbFetch('services', 'GET', null, '?order=display_order');
+      document.getElementById('stat-services').textContent = servicesData.length;
+      tbody.innerHTML = servicesData.map(s => `
+        <tr>
+          <td><i class="fas ${getIcon(s.icon)}" style="font-size:1.2rem;color:var(--blue-600)"></i></td>
+          <td><strong>${s.title}</strong></td>
+          <td style="max-width:200px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${s.description || '-'}</td>
+          <td><span class="admin-badge-${s.active ? 'on' : 'off'}">${s.active ? 'نشط' : 'مخفي'}</span></td>
+          <td style="display:flex;gap:6px">
+            <button class="btn-edit" onclick="editService('${s.id}')"><i class="fas fa-edit"></i> تعديل</button>
+            <button class="btn-danger" onclick="deleteService('${s.id}')"><i class="fas fa-trash"></i> حذف</button>
+          </td>
+        </tr>
+      `).join('') || '<tr><td colspan="5" style="text-align:center;padding:24px;color:var(--neutral-500)">لا توجد خدمات</td></tr>';
+    } catch(e) { tbody.innerHTML = '<tr><td colspan="5" style="color:var(--error);text-align:center;padding:24px">خطأ في التحميل</td></tr>'; }
+  }
+
+  function editService(id) {
+    const s = servicesData.find(x => x.id === id);
+    if (!s) return;
+    document.getElementById('service-id').value = s.id;
+    document.getElementById('service-title').value = s.title;
+    document.getElementById('service-icon').value = s.icon || '';
+    document.getElementById('service-desc').value = s.description || '';
+    document.getElementById('service-active').value = s.active.toString();
+    document.getElementById('service-modal-title').textContent = 'تعديل الخدمة';
+    openModal('service-modal');
+  }
+
+  async function deleteService(id) {
+    if (!confirm('هل تريد حذف هذه الخدمة؟')) return;
+    await sbFetch('services', 'DELETE', null, `?id=eq.${id}`);
+    await loadAdminServices(); loadServices();
+  }
+
+  document.getElementById('service-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const id = document.getElementById('service-id').value;
+    const payload = {
+      title: document.getElementById('service-title').value,
+      icon: document.getElementById('service-icon').value,
+      description: document.getElementById('service-desc').value,
+      active: document.getElementById('service-active').value === 'true',
+    };
+    if (id) {
+      await sbFetch('services', 'PATCH', payload, `?id=eq.${id}`);
+    } else {
+      await sbFetch('services', 'POST', payload);
+    }
+    closeModal('service-modal');
+    document.getElementById('service-form').reset();
+    document.getElementById('service-id').value = '';
+    document.getElementById('service-modal-title').textContent = 'إضافة خدمة جديدة';
+    await loadAdminServices(); loadServices();
+  });
+
+  // ── ADMIN: DESTINATIONS ──
+  let destData = [];
+  async function loadAdminDestinations() {
+    const tbody = document.getElementById('destinations-table-body');
+    try {
+      destData = await sbFetch('destinations', 'GET', null, '?order=display_order');
+      document.getElementById('stat-destinations').textContent = destData.filter(d => d.active).length;
+      tbody.innerHTML = destData.map(d => `
+        <tr>
+          <td>${d.image_url ? `<img src="${d.image_url}" alt="">` : '-'}</td>
+          <td><strong>${d.name}</strong></td>
+          <td>${d.country || '-'}</td>
+          <td>${d.tag || '-'}</td>
+          <td><span class="admin-badge-${d.active ? 'on' : 'off'}">${d.active ? 'نشط' : 'مخفي'}</span></td>
+          <td style="display:flex;gap:6px">
+            <button class="btn-edit" onclick="editDest('${d.id}')"><i class="fas fa-edit"></i> تعديل</button>
+            <button class="btn-danger" onclick="deleteDest('${d.id}')"><i class="fas fa-trash"></i> حذف</button>
+          </td>
+        </tr>
+      `).join('') || '<tr><td colspan="6" style="text-align:center;padding:24px;color:var(--neutral-500)">لا توجد وجهات</td></tr>';
+    } catch(e) { tbody.innerHTML = '<tr><td colspan="6" style="color:var(--error);text-align:center;padding:24px">خطأ في التحميل</td></tr>'; }
+  }
+
+  function editDest(id) {
+    const d = destData.find(x => x.id === id);
+    if (!d) return;
+    document.getElementById('dest-id').value = d.id;
+    document.getElementById('dest-name').value = d.name;
+    document.getElementById('dest-country').value = d.country || '';
+    document.getElementById('dest-tag').value = d.tag || '';
+    document.getElementById('dest-img').value = d.image_url || '';
+    document.getElementById('dest-desc').value = d.description || '';
+    document.getElementById('dest-active').value = d.active.toString();
+    document.getElementById('dest-modal-title').textContent = 'تعديل الوجهة';
+    openModal('dest-modal');
+  }
+
+  async function deleteDest(id) {
+    if (!confirm('هل تريد حذف هذه الوجهة؟')) return;
+    await sbFetch('destinations', 'DELETE', null, `?id=eq.${id}`);
+    await loadAdminDestinations(); loadDestinations();
+  }
+
+  document.getElementById('dest-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const id = document.getElementById('dest-id').value;
+    const payload = {
+      name: document.getElementById('dest-name').value,
+      country: document.getElementById('dest-country').value,
+      tag: document.getElementById('dest-tag').value,
+      image_url: document.getElementById('dest-img').value,
+      description: document.getElementById('dest-desc').value,
+      active: document.getElementById('dest-active').value === 'true',
+    };
+    if (id) {
+      await sbFetch('destinations', 'PATCH', payload, `?id=eq.${id}`);
+    } else {
+      await sbFetch('destinations', 'POST', payload);
+    }
+    closeModal('dest-modal');
+    document.getElementById('dest-form').reset();
+    document.getElementById('dest-id').value = '';
+    document.getElementById('dest-modal-title').textContent = 'إضافة وجهة سياحية';
+    await loadAdminDestinations(); loadDestinations();
+  });
+
+  // ── ADMIN: TESTIMONIALS ──
+  let testiData = [];
+  async function loadAdminTestimonials() {
+    const tbody = document.getElementById('testimonials-table-body');
+    try {
+      testiData = await sbFetch('testimonials', 'GET', null, '?order=created_at.desc');
+      tbody.innerHTML = testiData.map(t => `
+        <tr>
+          <td><strong>${t.name}</strong></td>
+          <td style="color:var(--gold-500)">${'★'.repeat(t.rating)}</td>
+          <td>${t.location || '-'}</td>
+          <td style="max-width:180px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${t.comment || ''}</td>
+          <td style="display:flex;gap:6px">
+            <button class="btn-edit" onclick="editTesti('${t.id}')"><i class="fas fa-edit"></i> تعديل</button>
+            <button class="btn-danger" onclick="deleteTesti('${t.id}')"><i class="fas fa-trash"></i> حذف</button>
+          </td>
+        </tr>
+      `).join('') || '<tr><td colspan="5" style="text-align:center;padding:24px;color:var(--neutral-500)">لا توجد تقييمات</td></tr>';
+    } catch(e) { tbody.innerHTML = '<tr><td colspan="5" style="color:var(--error);text-align:center;padding:24px">خطأ في التحميل</td></tr>'; }
+  }
+
+  function editTesti(id) {
+    const t = testiData.find(x => x.id === id);
+    if (!t) return;
+    document.getElementById('testi-id').value = t.id;
+    document.getElementById('testi-name').value = t.name;
+    document.getElementById('testi-loc').value = t.location || '';
+    document.getElementById('testi-rating').value = t.rating;
+    document.getElementById('testi-comment').value = t.comment || '';
+    document.getElementById('testi-modal-title').textContent = 'تعديل التقييم';
+    openModal('testi-modal');
+  }
+
+  async function deleteTesti(id) {
+    if (!confirm('هل تريد حذف هذا التقييم؟')) return;
+    await sbFetch('testimonials', 'DELETE', null, `?id=eq.${id}`);
+    await loadAdminTestimonials(); loadTestimonials();
+  }
+
+  document.getElementById('testi-form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const id = document.getElementById('testi-id').value;
+    const payload = {
+      name: document.getElementById('testi-name').value,
+      location: document.getElementById('testi-loc').value,
+      rating: parseInt(document.getElementById('testi-rating').value),
+      comment: document.getElementById('testi-comment').value,
+    };
+    if (id) {
+      await sbFetch('testimonials', 'PATCH', payload, `?id=eq.${id}`);
+    } else {
+      await sbFetch('testimonials', 'POST', payload);
+    }
+    closeModal('testi-modal');
+    document.getElementById('testi-form').reset();
+    document.getElementById('testi-id').value = '';
+    document.getElementById('testi-modal-title').textContent = 'إضافة تقييم';
+    await loadAdminTestimonials(); loadTestimonials();
+  });
+
+  // ── ADMIN: MESSAGES ──
+  async function loadAdminMessages() {
+    const list = document.getElementById('messages-list');
+    try {
+      const data = await sbFetch('contact_messages', 'GET', null, '?order=created_at.desc');
+      const unread = data.filter(m => !m.read).length;
+      document.getElementById('stat-messages').textContent = unread;
+      document.getElementById('unread-badge').textContent = unread > 0 ? unread : '';
+      if (!data.length) { list.innerHTML = '<p style="text-align:center;color:var(--neutral-500);padding:40px">لا توجد رسائل</p>'; return; }
+      list.innerHTML = data.map(m => `
+        <div class="admin-msg-card ${m.read ? '' : 'unread'}">
+          <div class="admin-msg-header">
+            <span class="admin-msg-name">
+              ${!m.read ? '<span style="background:var(--gold-400);color:var(--blue-900);border-radius:4px;padding:1px 8px;font-size:.72rem;margin-left:8px">جديد</span>' : ''}
+              ${m.name}
+            </span>
+            <span class="admin-msg-date">${new Date(m.created_at).toLocaleDateString('ar-YE')}</span>
+          </div>
+          <div class="admin-msg-info">
+            ${m.phone ? `<i class="fas fa-phone" style="color:var(--blue-600)"></i> ${m.phone}   ` : ''}
+            ${m.email ? `<i class="fas fa-envelope" style="color:var(--blue-600)"></i> ${m.email}` : ''}
+          </div>
+          <div class="admin-msg-text">${m.message}</div>
+          <div style="display:flex;gap:8px;margin-top:12px">
+            ${!m.read ? `<button class="btn-edit" onclick="markRead('${m.id}')"><i class="fas fa-check"></i> تحديد كمقروء</button>` : ''}
+            <button class="btn-danger" onclick="deleteMsg('${m.id}')"><i class="fas fa-trash"></i> حذف</button>
+          </div>
+        </div>
+      `).join('');
+    } catch(e) { list.innerHTML = '<p style="color:var(--error);text-align:center;padding:40px">خطأ في التحميل</p>'; }
+  }
+
+  async function markRead(id) {
+    await sbFetch('contact_messages', 'PATCH', { read: true }, `?id=eq.${id}`);
+    loadAdminMessages();
+  }
+
+  async function deleteMsg(id) {
+    if (!confirm('هل تريد حذف هذه الرسالة؟')) return;
+    await sbFetch('contact_messages', 'DELETE', null, `?id=eq.${id}`);
+    loadAdminMessages();
+  }
+
+  // ── MODALS ──
+  function openModal(id) {
+    document.getElementById(id).classList.add('open');
+  }
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('open');
+  }
+  document.querySelectorAll('.modal-overlay').forEach(m => {
+    m.addEventListener('click', e => { if (e.target === m) m.classList.remove('open'); });
+  });
+
+  // ── INIT ──
+  (async () => {
+    await Promise.all([loadServices(), loadOffers(), loadDestinations(), loadTestimonials()]);
+  })();
+
+  // ── INTERSECTION OBSERVER for animations ──
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .offer-card, .testi-card, .dest-card, .contact-item').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = 'opacity .5s ease, transform .5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
